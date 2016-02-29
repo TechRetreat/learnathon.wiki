@@ -1,0 +1,13 @@
+- X-treme Git
+- AI for games
+- VR (Cardboard?)
+- AI/ML
+- iOS Continuation
+- Android Continuation
+- TechTanks
+- Wearables
+- Heroku
+- Firebase
+- Advanced CSS
+- Animation
+- Campus tour & Uni Life
