@@ -1,7 +1,7 @@
 #Welcome to the learnathon wiki!
 
 #TOC
-- Streams
+- [Streams](https://github.com/TechRetreat/learnathon/wiki#streams)
 - Workshops
 
 #Streams
