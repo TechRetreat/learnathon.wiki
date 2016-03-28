@@ -1,2 +1,2 @@
-- [Initial Brainstorm Ideas]()
+- [Initial Brainstorm Ideas](https://github.com/TechRetreat/learnathon/wiki/Workshop-Brainstorm)
 - [Suggestions + Rankings](https://github.com/TechRetreat/learnathon/wiki/Workshop-Initial-Suggesstions---Rankings)
