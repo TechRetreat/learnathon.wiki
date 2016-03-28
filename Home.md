@@ -2,7 +2,7 @@
 
 #TOC
 - [Streams](https://github.com/TechRetreat/learnathon/wiki#streams)
-- Workshops
+- [Workshops](https://github.com/TechRetreat/learnathon/wiki#workshops)
 
 #Streams
 ##Web
