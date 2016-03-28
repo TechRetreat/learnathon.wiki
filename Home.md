@@ -2,5 +2,5 @@
 
 #TOC
 - [Streams](https://github.com/TechRetreat/learnathon/wiki/Streams)
-- [Workshops](https://github.com/TechRetreat/learnathon/wiki#workshops)
+- [Workshops](https://github.com/TechRetreat/learnathon/wiki/Workshops)
 
