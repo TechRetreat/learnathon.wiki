@@ -1,1 +1,2 @@
---fill me--
+- [Initial Brainstorm Ideas]()
+- [Suggestions + Rankings](https://github.com/TechRetreat/learnathon/wiki/Workshop-Initial-Suggesstions---Rankings)
