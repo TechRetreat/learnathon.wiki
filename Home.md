@@ -35,6 +35,8 @@
 - Demo: [iOS Demo](https://github.com/TechRetreat/learnathon-ios)
 - Contact: [Paul Bardea](mailto:paul@techretreat.ca)
 
+#Workshops
+- [Idea suggestions + rankings]()
 
 
 #Archived Pages
