@@ -18,13 +18,13 @@
 - Contact: Adam or Steven
 
 ##Android
-*Insert description here*
+###Build a Geocaching application from scratch for the Android platform!
 - Lesson plan: [Android](https://github.com/TechRetreat/learnathon/tree/master/mobile/android)
 - Demo: [Android Demo](https://github.com/TechRetreat/learnathon-android)
 - Contact: Jason Zukewich
 
 ##iOS
-*Insert description here*
+###Build a Geocaching application from scratch for the iOS platform!
 - Lesson plan: [iOS](https://github.com/TechRetreat/learnathon/tree/master/mobile/ios)
 - Demo: [iOS Demo](https://github.com/TechRetreat/learnathon-ios)
 - Contact: [Paul Bardea](mailto:paul@techretreat.ca)
