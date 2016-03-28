@@ -1,5 +1,9 @@
 #Welcome to the learnathon wiki!
 
+#TOC
+- Streams
+- Workshops
+
 #Streams
 ##Web
 *Insert description here*
