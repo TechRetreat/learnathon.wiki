@@ -1,18 +1,18 @@
 #Streams
 ##Web
-*Insert description here*
+Build your own portfolio website!
 - Lesson plan: [Web](https://github.com/TechRetreat/learnathon/tree/master/web)
 - Demo: [Web Demo](https://github.com/TechRetreat/learnathon-web)
 - Contact: Dave Pagurek
 
 ##Game
-*Insert description here*
+Build your own side scroller game!
 - Lesson plan: [Game Dev](https://github.com/TechRetreat/learnathon/tree/master/gamedev)
 - Demo: [Game Demo](https://github.com/TechRetreat/learnathon-game)
 - Contact: Frieda
 
 ##Hardware
-*Insert description here*
+Build your own robotic car!
 - Lesson plan: [Hardware](https://github.com/TechRetreat/learnathon/tree/master/hardware)
 - Demo: [Hardware Demo](https://github.com/TechRetreat/learnathon-hardware)
 - Contact: Adam or Steven
